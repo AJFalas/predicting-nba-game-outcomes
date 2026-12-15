@@ -1,0 +1,5 @@
+# Ignore everything in this folder except the project files
+/*
+!/.gitignore
+!/README.md
+!/logistic_regression.ipynb
