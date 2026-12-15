@@ -30,4 +30,4 @@ The saved outputs can be read without running anything. To rerun the notebook yo
 1. For each team, get the 2024-25 regular-season game log from its Basketball Reference page.
 2. Put each log on its own sheet, named by team nickname as in the notebook (`Hawks`, `76ers`, `Trailblazers`, ...).
 3. Keep the two header rows (`Score` / `Team` / `Opponent` above the stat names), the 82 games in date order, and the season-total row at the bottom. The home/away column (`@` for away games) must be named `H`.
-4. Save the workbook next to the notebook and choose **Restart & Run All**. It takes about 3 minutes.
+4. Save the workbook next to the notebook and choose **Restart & Run All**.
